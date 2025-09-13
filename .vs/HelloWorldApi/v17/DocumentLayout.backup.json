@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|c:\\users\\student\\source\\repos\\helloworldapi\\helloworldapi\\helloworldapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|solutionrelative:helloworldapi\\helloworldapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|c:\\users\\student\\source\\repos\\helloworldapi\\helloworldapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|solutionrelative:helloworldapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|c:\\users\\student\\source\\repos\\helloworldapi\\helloworldapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|solutionrelative:helloworldapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|c:\\users\\student\\source\\repos\\helloworldapi\\helloworldapi\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF80DDF6-00E8-4DDC-9172-CB4BC20B238B}|HelloWorldApi\\HelloWorldApi.csproj|solutionrelative:helloworldapi\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\Program.cs",
+              "RelativeDocumentMoniker": "HelloWorldApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\Program.cs",
+              "RelativeToolTip": "HelloWorldApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:35:38.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HelloWorldController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\Controllers\\HelloWorldController.cs",
+              "RelativeDocumentMoniker": "HelloWorldApi\\Controllers\\HelloWorldController.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\Controllers\\HelloWorldController.cs",
+              "RelativeToolTip": "HelloWorldApi\\Controllers\\HelloWorldController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:35:20.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HelloWorldApi",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\HelloWorldApi.csproj",
+              "RelativeDocumentMoniker": "HelloWorldApi\\HelloWorldApi.csproj",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\HelloWorldApi.csproj",
+              "RelativeToolTip": "HelloWorldApi\\HelloWorldApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-13T07:33:59.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\appsettings.json",
+              "RelativeDocumentMoniker": "HelloWorldApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\HelloWorldApi\\HelloWorldApi\\appsettings.json",
+              "RelativeToolTip": "HelloWorldApi\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T07:33:41.815Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
